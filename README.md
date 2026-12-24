@@ -36,6 +36,7 @@ Visit **[aditya-elite.github.io](https://aditya-elite.github.io)**
 
 ## Awards & Certificates
 
+- **Internship Certificate** — Full Stack Intern, ATRIBS Software Systems Pvt. Ltd. (June–August 2026) ([certificate](certificates/atribs-internship-2026.jpg))
 - **2nd Prize** — Rush Hour 24-Hour Hackathon 2026, Sathyabama Institute of Science and Technology ([certificate](certificates/rush-hour-2026.jpg))
 - **Special Mention** — ITERYX ’26 National Level 24-Hour Hackathon, St. Joseph’s College of Engineering ([certificate](certificates/iteryx-2026.jpg))
 - **Finalist** — iQOO Hackathon, Chennai City Battle 2026
@@ -46,7 +47,8 @@ Visit **[aditya-elite.github.io](https://aditya-elite.github.io)**
 ```text
 .
 ├── index.html          # Main portfolio page (HTML, CSS, Three.js scene, and interactions)
-├── certificates/       # Hackathon & challenge certificate images
+├── certificates/       # Internship, hackathon & challenge certificate images
+│   ├── atribs-internship-2026.jpg
 │   ├── rush-hour-2026.jpg
 │   ├── iteryx-2026.jpg
 │   └── gemini-for-bharat.jpg
