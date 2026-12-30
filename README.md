@@ -33,6 +33,8 @@ Visit **[aditya-elite.github.io](https://aditya-elite.github.io)**
 | **[RearGuard](https://github.com/aditya-elite/RearGuard)** | ONNX Runtime Web, WebAssembly, FastAPI, Chrome | On-device privacy guardian that detects and redacts faces and sensitive fields locally before cloud vision models see the page (*Smart India Hackathon — SIH26171*). |
 | **[VibeCall AI](https://github.com/aditya-elite/VibeCall-AI)** | Android, RNNoise, Sensor Fusion | Android prototype fusing 16 kHz microphone audio with accelerometer data and RNNoise suppression (*iQOO Hackathon 2026 Chennai City Battle Finalist*). |
 | **[Dynamic Traffic Simulation](https://github.com/aditya-elite/DYNAMIC-TRAFFIC-SIMULATION)** | C, Node.js, HTML | Adaptive, demand-driven urban intersection simulation powered by a native C engine and live web dashboard. |
+| **BriefReady** | React, Vite, Tailwind CSS, Python, FastAPI | Team project that turns client messages into evidence-linked, editable briefs. |
+| **KAAPAN** | React, TypeScript, Python, FastAPI, SQLite, Gemini API | Team project: a runtime security gateway that checks each AI agent action against user-confirmed permissions. |
 
 ## Awards & Certificates
 
